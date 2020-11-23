@@ -1,4 +1,4 @@
-Welcome to the tuya-iotos-embeded-sdk-multimedia wiki!
+Home | [主页](https://github.com/tuya/tuya-iotos-embeded-sdk-multimedia/wiki/%E4%B8%BB%E9%A1%B5)
 
 This SDK is used to develop devices such as IP camera, doorbell, floodlight etc. 
 

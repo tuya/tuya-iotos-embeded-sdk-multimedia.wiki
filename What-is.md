@@ -1,3 +1,5 @@
+What | [名词解释](https://github.com/tuya/tuya-iotos-embeded-sdk-multimedia/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
+
 # What is PID?
 PID is the ID of one product, which defines one category of devices: what they are called and what they can do.
 
@@ -5,7 +7,7 @@ PID is the ID of one product, which defines one category of devices: what they a
 For any device connecting to Tuya Cloud, one pair of UUID&AUTHKEY is needed for registration. 
 
 # What is TOKEN?
-When a user is pairing one device to an account, TOKEN is generated on the APP and transfered to device(via WiFi/QR/LAN etc.). Then device uses the TOKEN to reigister to Tuya Cloud. TOKEN expires in ten minute.
+When a user is pairing one device to an account, TOKEN is generated on the APP and transfered to device(via WiFi/QR/LAN etc.). Then device uses the TOKEN to register to Tuya Cloud. TOKEN expires in ten minute.
 
 # What is device ID?
 After device registered to Tuya Cloud, a device ID is automatically generated. It specifies the connection between the device and user's account, and is returned to device, used as ID for all following communications with Tuya Cloud.
